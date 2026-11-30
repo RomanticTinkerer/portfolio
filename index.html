@@ -326,8 +326,7 @@
       const STORAGE_KEY = 'animesh-portfolio-theme';
 
       const stored = localStorage.getItem(STORAGE_KEY);
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const initial = stored || (prefersDark ? 'dark' : 'light');
+      const initial = stored || 'dark';
       root.setAttribute('data-theme', initial);
 
       toggle.addEventListener('click', () => {

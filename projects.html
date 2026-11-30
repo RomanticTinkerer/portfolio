@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Animesh Singh — Projects</title>
-  <meta name="description" content="Open-source projects by Animesh Singh: Treasury, Deep Focus, Eclectic Home, Solene, Thinking Space, and AudioHawk." />
+  <meta name="description" content="Open-source projects by Animesh Singh: Treasury, Deep Focus, Eclectic Home, solene, Thinking Space, AudioHawk, OneUp, Alexandrite, citrine, and GlyphBud." />
   <meta name="author" content="Animesh Singh" />
 
   <!-- Fonts + Material Symbols -->
@@ -98,12 +98,14 @@
           </div>
           <p class="project-desc">
             Linux splits installs across Flatpak, Snap, APT, DNF, Pacman/AUR, AppImage, and tarballs.
-            Treasury is a PyQt6 application with one backend per format, a distro detector, Polkit for system installs, and bubblewrap around AUR builds.
+            Treasury pairs one backend per format and distro detection with a native GTK 4 and libadwaita UI alongside PyQt6, a Rust rewrite with a D-Bus root helper and Polkit for system installs, and bubblewrap sandboxing around AUR builds.
             <a href="https://github.com/RomanticTinkerer/treasury" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
           </p>
           <div class="project-tags">
             <m3-chip variant="assist">GNU/Linux</m3-chip>
+            <m3-chip variant="assist">Rust</m3-chip>
             <m3-chip variant="assist">Python</m3-chip>
+            <m3-chip variant="assist">GTK 4</m3-chip>
             <m3-chip variant="assist">PyQt6</m3-chip>
             <m3-chip variant="assist">Polkit</m3-chip>
           </div>
@@ -117,12 +119,13 @@
             <h2 class="project-name">Deep Focus</h2>
           </div>
           <p class="project-desc">
-            A focus session enforced by a root daemon, not a browser timer. It writes a marked block in /etc/hosts, signals blocked processes, and can take the notifications name on D-Bus. The client talks to the daemon over a Unix socket. A PyQt6 GUI, a CLI, and a systemd unit ship with it.
+            A focus session enforced by a root daemon, not a browser timer. It writes a marked block in /etc/hosts, signals blocked processes, and can take the notifications name on D-Bus. The client talks to the daemon over a Unix socket. A Flutter GUI styled like a Hollow Knight charm inventory, a CLI, and a systemd unit ship with it.
             <a href="https://github.com/RomanticTinkerer/deepfocus" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
           </p>
           <div class="project-tags">
             <m3-chip variant="assist">GNU/Linux</m3-chip>
             <m3-chip variant="assist">Python</m3-chip>
+            <m3-chip variant="assist">Flutter</m3-chip>
             <m3-chip variant="assist">systemd</m3-chip>
             <m3-chip variant="assist">D-Bus</m3-chip>
           </div>
@@ -170,7 +173,7 @@
             <h2 class="project-name">Thinking Space</h2>
           </div>
           <p class="project-desc">
-            An offline Android app for any phone. The assistant gesture captures the screen, then you can mark it up, attach a voice note, and save it on the device. Search uses on-device OCR and Whisper, and the app has no internet permission.
+            An offline Android app for any phone. The assistant gesture captures the screen with crop, markup, and voice notes; search uses on-device PaddleOCR and Whisper, and the app has no internet permission. It extracts smart chips, to-dos, and calendar events, with repeating reminders, a Today agenda, quiet hours, and AES-256 encrypted local backups.
             <a href="https://github.com/RomanticTinkerer/Thinking-Space" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
           </p>
           <div class="project-tags">
@@ -188,14 +191,86 @@
             <h2 class="project-name">AudioHawk</h2>
           </div>
           <p class="project-desc">
-            Listening profiles on PipeWire. The core is C, with GTK 4 for GNOME-family desktops and Qt 6 for Plasma.
+            A PipeWire audio enhancer and listening-profile manager for GNU/Linux (v0.5.5). Built in C with a GTK 4 and libadwaita interface, it offers nine listening profiles (including Study and Classes), per-app device memory, virtual surround, system pitch shifting, and seven centre-channel effects.
             <a href="https://github.com/RomanticTinkerer/audiohawk" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
           </p>
           <div class="project-tags">
             <m3-chip variant="assist">GNU/Linux</m3-chip>
             <m3-chip variant="assist">C</m3-chip>
-            <m3-chip variant="assist">C++</m3-chip>
+            <m3-chip variant="assist">GTK 4</m3-chip>
             <m3-chip variant="assist">PipeWire</m3-chip>
+          </div>
+        </div>
+      </article>
+
+      <!-- OneUp -->
+      <article class="project-card" id="project-oneup">
+        <div class="project-content">
+          <div class="project-header">
+            <h2 class="project-name">OneUp</h2>
+          </div>
+          <p class="project-desc">
+            A math toy made in Godot set in a dark, waving void. You drag, merge, split, and group numbers with exact fraction arithmetic and presets spanning basic counting to i, e, sin, and log, with v1.0 standalone builds for Linux and Windows.
+            <a href="https://github.com/RomanticTinkerer/OneUp" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
+          </p>
+          <div class="project-tags">
+            <m3-chip variant="assist">Godot</m3-chip>
+            <m3-chip variant="assist">GDScript</m3-chip>
+            <m3-chip variant="assist">Linux</m3-chip>
+            <m3-chip variant="assist">Windows</m3-chip>
+          </div>
+        </div>
+      </article>
+
+      <!-- Alexandrite -->
+      <article class="project-card" id="project-alexandrite">
+        <div class="project-content">
+          <div class="project-header">
+            <h2 class="project-name">Alexandrite</h2>
+          </div>
+          <p class="project-desc">
+            A human-like, Elo-conditioned chess engine and Stockfish-backed game reviewer. Candidate moves are scored through an internal state vector (confidence, nervousness, risk, respect) and horizon calibrated per rating band rather than playing raw engine lines.
+          </p>
+          <div class="project-tags">
+            <m3-chip variant="assist">Python</m3-chip>
+            <m3-chip variant="assist">Chess Engine</m3-chip>
+          </div>
+        </div>
+      </article>
+
+      <!-- citrine -->
+      <article class="project-card" id="project-citrine">
+        <div class="project-content">
+          <div class="project-header">
+            <h2 class="project-name">citrine</h2>
+          </div>
+          <p class="project-desc">
+            An open AGPL-3.0 API and downloader for chess game data built for Alexandrite. It turns PGN text and Lichess or Chess.com links into validated JSON records in SQLite exportable as JSONL or PGN, with a FastAPI server, CLI, TUI, and GTK 4 window.
+            <a href="https://github.com/RomanticTinkerer/citrine" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
+          </p>
+          <div class="project-tags">
+            <m3-chip variant="assist">Python</m3-chip>
+            <m3-chip variant="assist">FastAPI</m3-chip>
+            <m3-chip variant="assist">SQLite</m3-chip>
+            <m3-chip variant="assist">GTK 4</m3-chip>
+          </div>
+        </div>
+      </article>
+
+      <!-- GlyphBud -->
+      <article class="project-card" id="project-glyphbud">
+        <div class="project-content">
+          <div class="project-header">
+            <h2 class="project-name">GlyphBud</h2>
+          </div>
+          <p class="project-desc">
+            A Kotlin and Jetpack Compose Android utility for Nothing's Glyph interface. It plays priority-ordered flash patterns for calls, alarms, reminders, notifications, charging steps, and FFT-based music reactivity, alongside a Quick Settings motion-cues overlay.
+            <a href="https://github.com/RomanticTinkerer/GlyphBud" target="_blank" rel="noopener noreferrer" class="inline-link">Repository</a>
+          </p>
+          <div class="project-tags">
+            <m3-chip variant="assist">Android</m3-chip>
+            <m3-chip variant="assist">Kotlin</m3-chip>
+            <m3-chip variant="assist">Jetpack Compose</m3-chip>
           </div>
         </div>
       </article>
@@ -286,8 +361,7 @@
       const STORAGE_KEY = 'animesh-portfolio-theme';
 
       const stored = localStorage.getItem(STORAGE_KEY);
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const initial = stored || (prefersDark ? 'dark' : 'light');
+      const initial = stored || 'dark';
       root.setAttribute('data-theme', initial);
 
       toggle.addEventListener('click', () => {
