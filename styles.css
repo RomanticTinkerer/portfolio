@@ -153,10 +153,10 @@
    The dock is left alone and stays red.
    =================================================== */
 
-.hero, .flagship-section, .recognition-section, .project-card:nth-child(-n+3) {
+.hero, .recognition-section, .project-card:nth-child(-n+3) {
   --p: #FFA3AE; --on-p: #5B0A14; --p-c: #8F0417; --on-p-c: #FFE8EB; --f: 255 71 87;
 }
-.about-section, .ventures-section, .project-card:nth-child(4), .project-card:nth-child(5) {
+.about-section, .ventures-section, .flagship-section, .project-card:nth-child(4), .project-card:nth-child(5) {
   --p: #FFA98A; --on-p: #7A2E1E; --p-c: #C24D33; --on-p-c: #FFF4EF; --f: 255 122 89;
 }
 .education-section, .skills-section, .project-card:nth-child(n+6):nth-child(-n+8) {
@@ -166,10 +166,10 @@
   --p: #B4D658; --on-p: #2B3A0A; --p-c: #4D6B17; --on-p-c: #F5FAE6; --f: 180 214 88;
 }
 
-[data-theme="light"] .hero, [data-theme="light"] .flagship-section, [data-theme="light"] .recognition-section, [data-theme="light"] .project-card:nth-child(-n+3) {
+[data-theme="light"] .hero, [data-theme="light"] .recognition-section, [data-theme="light"] .project-card:nth-child(-n+3) {
   --p: #E11D3A; --on-p: #ffffff; --p-c: #FFA3AE; --on-p-c: #5B0A14; --f: 225 29 58;
 }
-[data-theme="light"] .about-section, [data-theme="light"] .ventures-section, [data-theme="light"] .project-card:nth-child(4), [data-theme="light"] .project-card:nth-child(5) {
+[data-theme="light"] .about-section, [data-theme="light"] .ventures-section, [data-theme="light"] .flagship-section, [data-theme="light"] .project-card:nth-child(4), [data-theme="light"] .project-card:nth-child(5) {
   --p: #C24D33; --on-p: #ffffff; --p-c: #FFD6C2; --on-p-c: #7A2E1E; --f: 194 77 51;
 }
 [data-theme="light"] .education-section, [data-theme="light"] .skills-section, [data-theme="light"] .project-card:nth-child(n+6):nth-child(-n+8) {
@@ -179,8 +179,8 @@
   --p: #4D6B17; --on-p: #ffffff; --p-c: #D9EC9A; --on-p-c: #2B3A0A; --f: 77 107 23;
 }
 
-.hero, .flagship-section, .recognition-section, .project-card:nth-child(-n+3),
-.about-section, .ventures-section, .project-card:nth-child(4), .project-card:nth-child(5),
+.hero, .recognition-section, .project-card:nth-child(-n+3),
+.about-section, .ventures-section, .flagship-section, .project-card:nth-child(4), .project-card:nth-child(5),
 .education-section, .skills-section, .project-card:nth-child(n+6):nth-child(-n+8),
 .writing-section, .contact-section, .project-card:nth-child(n+9) {
   --primary: var(--p);
