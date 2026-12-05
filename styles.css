@@ -8,18 +8,18 @@
 :root,
 [data-theme="dark"] {
   /* Surface hierarchy */
-  --surface:                 #140a0c;
-  --surface-dim:             #140a0c;
-  --surface-bright:          #3d2a2e;
-  --surface-container-lowest:#0d0607;
-  --surface-container-low:   #1c1013;
-  --surface-container:       #221417;
-  --surface-container-high:  #2d1c20;
-  --surface-container-highest:#39262a;
+  --surface:                 #121212;
+  --surface-dim:             #121212;
+  --surface-bright:          #3a3a3a;
+  --surface-container-lowest:#0d0d0d;
+  --surface-container-low:   #1a1a1a;
+  --surface-container:       #1f1f1f;
+  --surface-container-high:  #2a2a2a;
+  --surface-container-highest:#353535;
 
   /* Content */
-  --on-surface:              #f0dfe1;
-  --on-surface-variant:      #d8c2c5;
+  --on-surface:              #e6e6e6;
+  --on-surface-variant:      #c8c8c8;
 
   /* Primary */
   --primary:                 #FFA3AE;
@@ -38,8 +38,8 @@
   --on-tertiary-container:   #E6FCFF;
 
   /* Outline */
-  --outline:                 #a08c8f;
-  --outline-variant:         #534346;
+  --outline:                 #939393;
+  --outline-variant:         #474747;
 
   /* Surface tint */
   --surface-tint:            #FFA3AE;
@@ -63,7 +63,7 @@
   --shape-icon-fg:           var(--on-primary-container);
 
   /* Dock */
-  --dock-bg:                 rgba(34, 20, 23, 0.92);
+  --dock-bg:                 rgba(31, 31, 31, 0.92);
   --dock-border:             var(--outline-variant);
   --dock-item-hover:         rgba(255, 163, 174, 0.08);
   --dock-item-active-bg:     var(--primary-container);
@@ -97,17 +97,17 @@
 
 /* ── Light Theme ───────────────────────────── */
 [data-theme="light"] {
-  --surface:                 #fff8f8;
-  --surface-dim:             #e8d6d8;
-  --surface-bright:          #fff8f8;
+  --surface:                 #fafafa;
+  --surface-dim:             #dcdcdc;
+  --surface-bright:          #fafafa;
   --surface-container-lowest:#ffffff;
-  --surface-container-low:   #fceef0;
-  --surface-container:       #f6e8ea;
-  --surface-container-high:  #f0e2e4;
-  --surface-container-highest:#eadcde;
+  --surface-container-low:   #f4f4f4;
+  --surface-container:       #eeeeee;
+  --surface-container-high:  #e8e8e8;
+  --surface-container-highest:#e2e2e2;
 
-  --on-surface:              #231a1b;
-  --on-surface-variant:      #534346;
+  --on-surface:              #1c1c1c;
+  --on-surface-variant:      #474747;
 
   --primary:                 #E11D3A;
   --on-primary:              #ffffff;
@@ -122,8 +122,8 @@
   --tertiary-container:      #E6FCFF;
   --on-tertiary-container:   #003E5C;
 
-  --outline:                 #857375;
-  --outline-variant:         #d8c2c5;
+  --outline:                 #777777;
+  --outline-variant:         #c8c8c8;
 
   --surface-tint:            #E11D3A;
 
@@ -133,7 +133,7 @@
   --shape-icon-bg:           var(--primary-container);
   --shape-icon-fg:           var(--on-primary-container);
 
-  --dock-bg:                 rgba(246, 232, 234, 0.92);
+  --dock-bg:                 rgba(238, 238, 238, 0.92);
   --dock-border:             var(--outline-variant);
   --dock-item-hover:         rgba(225, 29, 58, 0.06);
   --dock-item-active-bg:     var(--primary-container);
@@ -144,6 +144,83 @@
   --sun-opacity: 1;  --moon-opacity: 0;
   --sun-scale: 1;    --moon-scale: 0.5;
 }
+
+/* ===================================================
+   Four-way palette split
+   The page is split into four equal parts (red, orange, blue, green).
+   Each part sets its own --p tokens, then the shared rule below
+   re-maps the root aliases so children (m3-card, m3-chip) inherit them.
+   The dock is left alone and stays red.
+   =================================================== */
+
+.hero, .recognition-section, .project-card:nth-child(-n+3) {
+  --p: #FFA3AE; --on-p: #5B0A14; --p-c: #8F0417; --on-p-c: #FFE8EB; --f: 255 71 87;
+}
+.about-section, .ventures-section, .project-card:nth-child(4), .project-card:nth-child(5) {
+  --p: #FFA98A; --on-p: #7A2E1E; --p-c: #C24D33; --on-p-c: #FFF4EF; --f: 255 122 89;
+}
+.education-section, .skills-section, .project-card:nth-child(n+6):nth-child(-n+8) {
+  --p: #7BEFFF; --on-p: #001F2E; --p-c: #003E5C; --on-p-c: #E6FCFF; --f: 0 194 255;
+}
+.writing-section, .contact-section, .project-card:nth-child(n+9) {
+  --p: #B4D658; --on-p: #2B3A0A; --p-c: #4D6B17; --on-p-c: #F5FAE6; --f: 180 214 88;
+}
+
+[data-theme="light"] .hero, [data-theme="light"] .recognition-section, [data-theme="light"] .project-card:nth-child(-n+3) {
+  --p: #E11D3A; --on-p: #ffffff; --p-c: #FFA3AE; --on-p-c: #5B0A14; --f: 225 29 58;
+}
+[data-theme="light"] .about-section, [data-theme="light"] .ventures-section, [data-theme="light"] .project-card:nth-child(4), [data-theme="light"] .project-card:nth-child(5) {
+  --p: #C24D33; --on-p: #ffffff; --p-c: #FFD6C2; --on-p-c: #7A2E1E; --f: 194 77 51;
+}
+[data-theme="light"] .education-section, [data-theme="light"] .skills-section, [data-theme="light"] .project-card:nth-child(n+6):nth-child(-n+8) {
+  --p: #007EA7; --on-p: #ffffff; --p-c: #7BEFFF; --on-p-c: #001F2E; --f: 0 126 167;
+}
+[data-theme="light"] .writing-section, [data-theme="light"] .contact-section, [data-theme="light"] .project-card:nth-child(n+9) {
+  --p: #4D6B17; --on-p: #ffffff; --p-c: #D9EC9A; --on-p-c: #2B3A0A; --f: 77 107 23;
+}
+
+.hero, .recognition-section, .project-card:nth-child(-n+3),
+.about-section, .ventures-section, .project-card:nth-child(4), .project-card:nth-child(5),
+.education-section, .skills-section, .project-card:nth-child(n+6):nth-child(-n+8),
+.writing-section, .contact-section, .project-card:nth-child(n+9) {
+  --primary: var(--p);
+  --on-primary: var(--on-p);
+  --primary-container: var(--p-c);
+  --on-primary-container: var(--on-p-c);
+  --surface-tint: var(--p);
+  --accent: var(--p);
+  --accent-container: var(--p-c);
+  --on-accent-container: var(--on-p-c);
+  --shape-icon-bg: var(--p-c);
+  --shape-icon-fg: var(--on-p-c);
+  --shape-fill-1: rgb(var(--f) / 0.06);
+  --shape-fill-2: rgb(var(--f) / 0.05);
+  --shape-fill-3: rgb(var(--f) / 0.04);
+  --dock-item-hover: rgb(var(--f) / 0.08);
+}
+
+/* Dock items and ambient shapes cycle the four palettes */
+#dock-home,#dock-github { --p:#FFA3AE; --p-c:#8F0417; --on-p-c:#FFE8EB; --f:255 71 87; }
+#dock-projects,#dock-medium { --p:#FFA98A; --p-c:#C24D33; --on-p-c:#FFF4EF; --f:255 122 89; }
+#dock-email { --p:#7BEFFF; --p-c:#003E5C; --on-p-c:#E6FCFF; --f:0 194 255; }
+#dock-discord,#dock-theme-toggle { --p:#B4D658; --p-c:#4D6B17; --on-p-c:#F5FAE6; --f:180 214 88; }
+[data-theme="light"] #dock-home,[data-theme="light"] #dock-github { --p:#E11D3A; --p-c:#FFA3AE; --on-p-c:#5B0A14; --f:225 29 58; }
+[data-theme="light"] #dock-projects,[data-theme="light"] #dock-medium { --p:#C24D33; --p-c:#FFD6C2; --on-p-c:#7A2E1E; --f:194 77 51; }
+[data-theme="light"] #dock-email { --p:#007EA7; --p-c:#7BEFFF; --on-p-c:#001F2E; --f:0 126 167; }
+[data-theme="light"] #dock-discord,[data-theme="light"] #dock-theme-toggle { --p:#4D6B17; --p-c:#D9EC9A; --on-p-c:#2B3A0A; --f:77 107 23; }
+#dock-home,#dock-github,#dock-projects,#dock-medium,#dock-email,#dock-discord,#dock-theme-toggle {
+  --dock-item-active-bg: var(--p-c);
+  --dock-item-active-text: var(--on-p-c);
+  --dock-item-hover: rgb(var(--f) / 0.12);
+}
+.shape-1,.shape-5,.shape-9,.shape-13 { --shape-fill-1: rgb(255 71 87 / 0.06); --shape-fill-2: rgb(255 71 87 / 0.05); --shape-fill-3: rgb(255 71 87 / 0.04); }
+[data-theme="light"] .shape-1,[data-theme="light"] .shape-5,[data-theme="light"] .shape-9,[data-theme="light"] .shape-13 { --shape-fill-1: rgb(225 29 58 / 0.06); --shape-fill-2: rgb(225 29 58 / 0.05); --shape-fill-3: rgb(225 29 58 / 0.04); }
+.shape-2,.shape-6,.shape-10,.shape-14 { --shape-fill-1: rgb(255 122 89 / 0.06); --shape-fill-2: rgb(255 122 89 / 0.05); --shape-fill-3: rgb(255 122 89 / 0.04); }
+[data-theme="light"] .shape-2,[data-theme="light"] .shape-6,[data-theme="light"] .shape-10,[data-theme="light"] .shape-14 { --shape-fill-1: rgb(194 77 51 / 0.06); --shape-fill-2: rgb(194 77 51 / 0.05); --shape-fill-3: rgb(194 77 51 / 0.04); }
+.shape-3,.shape-7,.shape-11,.shape-15 { --shape-fill-1: rgb(0 194 255 / 0.06); --shape-fill-2: rgb(0 194 255 / 0.05); --shape-fill-3: rgb(0 194 255 / 0.04); }
+[data-theme="light"] .shape-3,[data-theme="light"] .shape-7,[data-theme="light"] .shape-11,[data-theme="light"] .shape-15 { --shape-fill-1: rgb(0 126 167 / 0.06); --shape-fill-2: rgb(0 126 167 / 0.05); --shape-fill-3: rgb(0 126 167 / 0.04); }
+.shape-4,.shape-8,.shape-12,.shape-16 { --shape-fill-1: rgb(180 214 88 / 0.06); --shape-fill-2: rgb(180 214 88 / 0.05); --shape-fill-3: rgb(180 214 88 / 0.04); }
+[data-theme="light"] .shape-4,[data-theme="light"] .shape-8,[data-theme="light"] .shape-12,[data-theme="light"] .shape-16 { --shape-fill-1: rgb(77 107 23 / 0.06); --shape-fill-2: rgb(77 107 23 / 0.05); --shape-fill-3: rgb(77 107 23 / 0.04); }
 
 /* ===================================================
    Reset & Base
@@ -901,7 +978,7 @@ a:hover {
 }
 
 .dock-item:hover {
-  color: var(--text-primary);
+  color: var(--p, var(--text-primary));
   background: var(--dock-item-hover);
   transform: translateY(-1px);
   text-decoration: none;
