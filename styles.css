@@ -4,45 +4,45 @@
    M3 Expressive shapes + Material You tonal surfaces
    =================================================== */
 
-/* ── Material You Tonal Palette — Blue seed ────── */
+/* ── Material You Tonal Palette — Red seed ────── */
 :root,
 [data-theme="dark"] {
   /* Surface hierarchy */
-  --surface:                 #111318;
-  --surface-dim:             #111318;
-  --surface-bright:          #37393e;
-  --surface-container-lowest:#0c0e13;
-  --surface-container-low:   #1b1c22;
-  --surface-container:       #1f2127;
-  --surface-container-high:  #2a2c31;
-  --surface-container-highest:#35363c;
+  --surface:                 #140a0c;
+  --surface-dim:             #140a0c;
+  --surface-bright:          #3d2a2e;
+  --surface-container-lowest:#0d0607;
+  --surface-container-low:   #1c1013;
+  --surface-container:       #221417;
+  --surface-container-high:  #2d1c20;
+  --surface-container-highest:#39262a;
 
   /* Content */
-  --on-surface:              #e3e2e6;
-  --on-surface-variant:      #c4c6d0;
+  --on-surface:              #f0dfe1;
+  --on-surface-variant:      #d8c2c5;
 
   /* Primary */
-  --primary:                 #a8c8ff;
-  --on-primary:              #003062;
-  --primary-container:       #00468a;
-  --on-primary-container:    #d6e3ff;
+  --primary:                 #FFA3AE;
+  --on-primary:              #5B0A14;
+  --primary-container:       #8F0417;
+  --on-primary-container:    #FFE8EB;
 
   /* Secondary */
-  --secondary:               #bbc7db;
-  --secondary-container:     #3c4858;
-  --on-secondary-container:  #d7e3f7;
+  --secondary:               #FFA98A;
+  --secondary-container:     #7A2E1E;
+  --on-secondary-container:  #FFF4EF;
 
   /* Tertiary */
-  --tertiary:                #d5bee5;
-  --tertiary-container:      #4e3a5e;
-  --on-tertiary-container:   #f1dbff;
+  --tertiary:                #7BEFFF;
+  --tertiary-container:      #003E5C;
+  --on-tertiary-container:   #E6FCFF;
 
   /* Outline */
-  --outline:                 #8e9099;
-  --outline-variant:         #44474e;
+  --outline:                 #a08c8f;
+  --outline-variant:         #534346;
 
   /* Surface tint */
-  --surface-tint:            #a8c8ff;
+  --surface-tint:            #FFA3AE;
 
   /* Aliases */
   --bg-primary:              var(--surface);
@@ -56,16 +56,16 @@
   --border:                  var(--outline-variant);
 
   /* Shapes — tonal fills */
-  --shape-fill-1:            rgba(168, 200, 255, 0.06);
-  --shape-fill-2:            rgba(213, 190, 229, 0.05);
-  --shape-fill-3:            rgba(168, 200, 255, 0.04);
+  --shape-fill-1:            rgba(255, 71, 87, 0.06);
+  --shape-fill-2:            rgba(255, 169, 138, 0.05);
+  --shape-fill-3:            rgba(180, 214, 88, 0.04);
   --shape-icon-bg:           var(--primary-container);
   --shape-icon-fg:           var(--on-primary-container);
 
   /* Dock */
-  --dock-bg:                 rgba(31, 33, 39, 0.92);
+  --dock-bg:                 rgba(34, 20, 23, 0.92);
   --dock-border:             var(--outline-variant);
-  --dock-item-hover:         rgba(168, 200, 255, 0.08);
+  --dock-item-hover:         rgba(255, 163, 174, 0.08);
   --dock-item-active-bg:     var(--primary-container);
   --dock-item-active-text:   var(--on-primary-container);
   --dock-divider:            var(--outline-variant);
@@ -97,45 +97,45 @@
 
 /* ── Light Theme ───────────────────────────── */
 [data-theme="light"] {
-  --surface:                 #faf8ff;
-  --surface-dim:             #dbd9e0;
-  --surface-bright:          #faf8ff;
+  --surface:                 #fff8f8;
+  --surface-dim:             #e8d6d8;
+  --surface-bright:          #fff8f8;
   --surface-container-lowest:#ffffff;
-  --surface-container-low:   #f4f2f9;
-  --surface-container:       #eeedf4;
-  --surface-container-high:  #e8e7ef;
-  --surface-container-highest:#e3e1e9;
+  --surface-container-low:   #fceef0;
+  --surface-container:       #f6e8ea;
+  --surface-container-high:  #f0e2e4;
+  --surface-container-highest:#eadcde;
 
-  --on-surface:              #1b1b1f;
-  --on-surface-variant:      #44474e;
+  --on-surface:              #231a1b;
+  --on-surface-variant:      #534346;
 
-  --primary:                 #005fae;
+  --primary:                 #E11D3A;
   --on-primary:              #ffffff;
-  --primary-container:       #d5e3ff;
-  --on-primary-container:    #001b3c;
+  --primary-container:       #FFE8EB;
+  --on-primary-container:    #5B0A14;
 
-  --secondary:               #545f70;
-  --secondary-container:     #d8e3f7;
-  --on-secondary-container:  #111c2b;
+  --secondary:               #C24D33;
+  --secondary-container:     #FFD6C2;
+  --on-secondary-container:  #7A2E1E;
 
-  --tertiary:                #6d5677;
-  --tertiary-container:      #f6d9ff;
-  --on-tertiary-container:   #260f31;
+  --tertiary:                #007EA7;
+  --tertiary-container:      #E6FCFF;
+  --on-tertiary-container:   #003E5C;
 
-  --outline:                 #74777f;
-  --outline-variant:         #c4c6d0;
+  --outline:                 #857375;
+  --outline-variant:         #d8c2c5;
 
-  --surface-tint:            #005fae;
+  --surface-tint:            #E11D3A;
 
-  --shape-fill-1:            rgba(0, 95, 174, 0.06);
-  --shape-fill-2:            rgba(109, 86, 119, 0.05);
-  --shape-fill-3:            rgba(0, 95, 174, 0.04);
+  --shape-fill-1:            rgba(225, 29, 58, 0.06);
+  --shape-fill-2:            rgba(194, 77, 51, 0.05);
+  --shape-fill-3:            rgba(122, 159, 42, 0.04);
   --shape-icon-bg:           var(--primary-container);
   --shape-icon-fg:           var(--on-primary-container);
 
-  --dock-bg:                 rgba(238, 237, 244, 0.92);
+  --dock-bg:                 rgba(246, 232, 234, 0.92);
   --dock-border:             var(--outline-variant);
-  --dock-item-hover:         rgba(0, 95, 174, 0.06);
+  --dock-item-hover:         rgba(225, 29, 58, 0.06);
   --dock-item-active-bg:     var(--primary-container);
   --dock-item-active-text:   var(--on-primary-container);
   --dock-divider:            var(--outline-variant);
